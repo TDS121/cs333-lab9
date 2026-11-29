@@ -53,6 +53,8 @@ Your page should show Hello and a form with Username, Password and a Login butto
 
 Question 1: type anything in the boxes and click Login. What happens to the page and to what you typed? (Look at the address bar too.)
 
+The page reloads and the boxes go back empty again, the pop up to save password appears. In the address bar after the prot number `/?`. 
+
 Commit: `Part 1: login app`
 
 ---
