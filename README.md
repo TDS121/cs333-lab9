@@ -95,6 +95,8 @@ Save. You should see only the form.
 
 Question 2: what did you see with `true`? With `false`? Why does `renderCondition()` need curly braces around it in `App`?
 
+When false, the username and password appear for you to log in and when true, Hello appears on the page. The curly braces just sya that what is inside JavaScript and isnt text. `renderCondition()` shows what returns when react runs it
+
 Commit: `Part 2: if/else`
 
 ---
