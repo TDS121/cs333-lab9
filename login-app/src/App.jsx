@@ -7,6 +7,7 @@ const hour = new Date().getHours();
 console.log("The hour is", hour);
 
 
+// The whole page. Shows the hello screen or the login form.
 function App() {
   // isLoggedIn starts out false. setIsLoggedIn changes it and redraws the page.
   const [isLoggedIn, setIsLoggedIn] = useState(false);
@@ -14,12 +15,14 @@ function App() {
 
   console.log("App drew the page, isLoggedIn is", isLoggedIn);
 
-   function handleLogin(name) {
+  // Saves the name and logs the user in.
+  function handleLogin(name) {
     console.log("Login clicked");
     setUsername(name);
     setIsLoggedIn(true);
   }
 
+  // Logs the user out, so the form shows again.
   function handleLogout() {
     console.log("Log out clicked");
     setIsLoggedIn(false);

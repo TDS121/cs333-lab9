@@ -1,3 +1,4 @@
+// One text box. The props say what kind it is and what it shows.
 function Input(props) {
   return (
     <input
