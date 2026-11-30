@@ -194,6 +194,8 @@ TODO: look at the hour in the Console. Change `17` to a number that makes the me
 
 Question 5: when does the `<p>` show up, and when does nothing show up? Why is `&&` handier than a ternary here?
 
+`<p>` shows up when the hour is equal or later than the hour in `hour >= 17` (when true). Nothing shows up when user is logged in (`isLoggedIn = true`). In this situation it is better since there is nothing to show when false.
+
 Commit: `Part 4: ternary and &&`
 
 ---
