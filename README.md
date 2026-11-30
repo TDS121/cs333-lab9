@@ -370,7 +370,12 @@ TODO: click Login with the Username box empty, then type a name and click Login 
 
 Question 8: what happens with the box empty? With a name? Which line stops the empty one from logging in?
 
+Without a username, a red text appears "Please type a username". When i type in a username, it logs me in with an opening that says "Hello, " and then whatever the username I typed in. The `if (username ==="")` with `return` ends the function early
+
+
 Question 9: `Login` has its own `username`, and `App` has its own `username`. How does the name get from one to the other?
+
+Login calls when I click the button. `props.onLogin` is Apps `handleLogin` function, so the name comes in as the name parameter and `setUsername(name)` saves it in Aps username. Both are seperate
 
 Your whole `App.jsx` should look like this now (with your own console.logs if you added more):
 

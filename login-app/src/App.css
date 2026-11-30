@@ -25,3 +25,34 @@
 .error {
   color: crimson;
 }
+
+body {
+  background-color: #e8f3f1;
+  font-family: Arial, sans-serif;
+}
+
+.form {
+  background-color: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.form button,
+.App button {
+  background-color: teal;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+.form button:hover,
+.App button:hover {
+  background-color: darkcyan;
+}
+
+/* space out the Log out and counter buttons so they don't touch */
+.App > div button {
+  padding: 8px 14px;
+  margin: 4px;
+}
