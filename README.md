@@ -264,7 +264,11 @@ Click Login, then Log out, a few times. Watch the Console.
 
 Question 6: what does the Console print each time you click? Why does "App drew the page" show up again after every click? (You'll probably see each one twice. Same as Lab 8: that's React double-checking your code while you develop.)
 
+I can see "App drew the page, isLogged in is - true/false" twice and "login clicked" and "log out clicked". The second onbe shows is because App function gets ran again when the state gets change and `console.log` is inside App
+
 Question 7: the state lives in `App`, but the Login button is in `Login`. How does clicking the button in `Login` change `isLoggedIn` in `App`? (Follow `handleLogin` from `App` to the button.)
+
+`porps.onLogin` on the buttons onClick so clicking the button runs handlLogin in App and that calls setIsLoggedIn(true) to change the state
 
 Commit: `Part 5: useState`
 
