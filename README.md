@@ -175,6 +175,8 @@ The page should look the same. TODO: flip `isLoggedIn` to `true` and back to `fa
 
 Question 4: read `{isLoggedIn ? <h1>Hello</h1> : <Login />}` out loud in plain English. What does it say?
 
+Is logged in? If yes then Hello, else login
+
 10. `&&`. Sometimes you want to show something or nothing at all. Above `function App() {` (not inside it), add:
 
 ```jsx
